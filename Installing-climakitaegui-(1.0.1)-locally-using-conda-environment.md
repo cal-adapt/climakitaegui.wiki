@@ -2,7 +2,7 @@
 
 `climakitaegui` is dependent on the base `climakitae` package, so that package needs to be installed first:
 
-1. [Install climakitae using conda](https://github.com/cal-adapt/climakitae/wiki/Installing-climakitae-locally-using-conda-environment)
+1. [Install climakitae using conda](https://github.com/cal-adapt/climakitae/wiki/Installing-climakitae-(1.0.1)-locally-using-conda-environment)
 
 2. Activate `climakitae` environment: `conda activate climakitae`
 
