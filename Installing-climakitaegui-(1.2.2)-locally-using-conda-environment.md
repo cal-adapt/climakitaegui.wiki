@@ -6,7 +6,7 @@
 
 2. Activate `climakitae` environment: `conda activate climakitae`
 
-3. Download the conda lockfile from the cae-environments repo: [Linux](https://github.com/cal-adapt/cae-environments/blob/main/climakitae/1.2.2/conda-linux-64.lock) | [Windows](https://github.com/cal-adapt/cae-environments/blob/main/climakitae/1.2.2/conda-win-64.lock) | [MacOS Intel](https://github.com/cal-adapt/cae-environments/blob/main/climakitae/1.2.2/conda-osx-64.lock) | [MacOS Apple Silicon](https://github.com/cal-adapt/cae-environments/blob/main/climakitae/1.2.2/conda-osx-arm64.lock)
+3. Download the conda lockfile from the cae-environments repo: [Linux](https://github.com/cal-adapt/cae-environments/blob/main/conda-lock/climakitae/1.2.2/conda-linux-64.lock) | [Windows](https://github.com/cal-adapt/cae-environments/blob/main/conda-lock/climakitae/1.2.2/conda-win-64.lock) | [MacOS Intel](https://github.com/cal-adapt/cae-environments/blob/main/conda-lock/climakitae/1.2.2/conda-osx-64.lock) | [MacOS Apple Silicon](https://github.com/cal-adapt/cae-environments/blob/main/conda-lock/climakitae/1.2.2/conda-osx-arm64.lock)
 
 4. Run: `conda upgrade --file conda-linux-64.lock` (Linux) | `conda upgrade --file conda-win-64.lock` (Windows) | `conda upgrade --file conda-osx-64.lock` (MacOS Intel) | `conda upgrade --file conda-osx-arm64.lock` (MacOS Apple Silicon)
 
